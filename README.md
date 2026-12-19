@@ -19,6 +19,8 @@ LoanLens estimates an applicant's loan interest rate and probability of default 
 - `notebooks/09_Final_Integration_and_Submission.ipynb`: end-to-end final model and CSV generation.
 - `notebooks/10_Tree_Ensemble_Models.ipynb`: Step 4 decision-tree depth tuning, bagging and random forests for both targets, validation metrics, OOB diagnostics, feature importance, and tree plots.
 - `loanlens_tree_models.py` and `tests/test_tree_ensemble_models.py`: reusable estimator configurations and lightweight configuration/prediction-shape checks for Step 4.
+- `notebooks/11_Boosting_AdaBoost_XGBoost.ipynb`: Step 5 AdaBoost and XGBoost randomized CV searches, leakage-safe validation, XGBoost early stopping, and metrics for both targets.
+- `loanlens_boosting.py` and `tests/test_boosting.py`: reusable boosting search, early-stopping, metric, and lightweight prediction-shape helpers.
 - `loanlens_pipeline.py`: shared feature engineering, preprocessing, model evaluation, model export, and final CSV builder.
 - `app.py`: Streamlit interface that loads the saved model artifacts.
 - `MODEL_CARD.md` and `PROJECT_AUDIT.md`: model documentation and current completion record.
